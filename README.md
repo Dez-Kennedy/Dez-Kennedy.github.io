@@ -1,30 +1,27 @@
-**Student:** Dez Kennedy  
-Course: GIST 604B - Open Source GIS  
-Module 1: Open Source Infrastructure & Workflows  
-Assignment 1: GitHub Repository Management  
-University of Arizona  
+**Dez Kennedy - GIS Portfolio**  
+ 
+## About
+I'm a GIS student from the University of Arizona. I started studying GIS applications after having experience using it while serving in the U.S. Navy. I'm interested in the depth of it applications in both civilian and military settings.
 
-## Learning Goals
-In this assignment, I'm learning:
-- GitHub repository management and organization
-- Professional documentation with Markdown
-- Writing and running Python scripts
-- Using GitHub Codespaces as a cloud development environment
-- Practicing the Git workflow (stage → commit → push)
-- Understanding how open source projects use Issues for collaboration
+## Projects
+Links to course projects will be added as part of this assignment
 
-## Repository Purpose
-This repository demonstrates GitHub skills including:
-- Creating and organizing a professional project structure
-- Writing clear technical documentation
-- Executing Python code in GitHub Codespaces
-- Using Git for version control
-- Creating labeled Issues to model collaborative workflows
+## Tools and Technologies 
+- QGIS  3.44.15-2  
+- Windows Operating System  
+- No plugins used 
 
-## Repository Structure
-- `docs/` - documentation
-- `scripts/` - Python scripts
+## Proficient in the following tools:
+- QGIS
+- PostgreSQL
+- PostGIS
+- Jupyter Notebook
+- Geofabrik
+- OpenStreet Map
+- Leaflet
+- Visual Studio Code
+- Node.js
+- Docker-in-Docker
 
-## Usage
-To run the hello script:
-python scripts/hello.py
+- The various types of GIS skills practiced in this repository include basic map layouts, visualizing data, working with rasters and vectors, working with attribute tables, map projections, importing CSV spreadsheets, map analysis, and visualizing 3D data.
+
