@@ -1,0 +1,21 @@
+{
+  "name": "dez-kennedy.github.io",
+  "version": "1.0.0",
+  "description": "**Dez Kennedy - GIS Portfolio**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dez-Kennedy/Dez-Kennedy.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dez-Kennedy/Dez-Kennedy.github.io/issues"
+  },
+  "homepage": "https://github.com/Dez-Kennedy/Dez-Kennedy.github.io#readme"
+}
